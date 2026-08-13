@@ -1,0 +1,75 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusConnect — Smart Campus Utility & Student Services Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#/" class="brand"><span class="brand-mark">CC</span> CampusConnect</a>
+        <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+          <a href="#/">Home</a>
+          <a href="#/services">Services</a>
+          <a href="#/facilities">Facilities</a>
+          <a href="#/lost-found">Lost &amp; Found</a>
+          <a href="#/announcements">Announcements</a>
+          <a href="#/about">About</a>
+        </nav>
+        <div class="header-actions" id="headerActions"></div>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false"><span></span></button>
+      </div>
+      <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+        <a href="#/">Home</a>
+        <a href="#/services">Services</a>
+        <a href="#/facilities">Facilities</a>
+        <a href="#/lost-found">Lost &amp; Found</a>
+        <a href="#/announcements">Announcements</a>
+        <a href="#/about">About</a>
+        <div id="mobileAuthActions" style="padding-top:8px;display:flex;gap:8px;"></div>
+      </nav>
+    </header>
+
+    <main id="app" role="main"></main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="siteFooter">
+      <div class="footer-inner">
+        <div>
+          <div class="brand" style="color:#fff;margin-bottom:10px;"><span class="brand-mark">CC</span> CampusConnect</div>
+          <p style="font-size:13.5px;line-height:1.6;max-width:280px;color:rgba(255,255,255,0.6);">One digital portal for campus problem reporting, facility booking, lost &amp; found, and student services.</p>
+        </div>
+        <div><h4>Services</h4>
+          <a href="#/services">Report a Problem</a>
+          <a href="#/facilities">Facility Booking</a>
+          <a href="#/lost-found">Lost &amp; Found</a>
+          <a href="#/announcements">Announcements</a>
+        </div>
+        <div><h4>Portal</h4>
+          <a href="#/login">Login</a>
+          <a href="#/register">Register</a>
+          <a href="#/about">About CampusConnect</a>
+        </div>
+        <div><h4>Departments</h4>
+          <a href="#/services">IT Support</a>
+          <a href="#/services">Maintenance</a>
+          <a href="#/services">Security</a>
+        </div>
+      </div>
+      <div class="footer-bottom container">CampusConnect — Web Engineering CEP Demo · SW-207 · Built for demonstration purposes</div>
+    </footer>
+  </div>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <div class="modal-overlay hidden" id="modalOverlay"><div class="modal" id="modalBody"></div></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
